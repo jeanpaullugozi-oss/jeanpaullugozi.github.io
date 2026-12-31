@@ -64,17 +64,10 @@ footer{background:#0d1d38;color:#dce6f7;text-align:center;padding:28px 18px}
 @media(max-width:760px){.bio-grid{grid-template-columns:1fr}.bio-photo{max-width:300px;justify-self:center}.bio-list{grid-template-columns:1fr;gap:2px}.bio-list dd{margin:0 0 9px}}
 
 
-/* Profil professionnel et compétences */
-.skills-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.skill-card{background:var(--pale);border:1px solid #e1e9f5;border-radius:16px;padding:22px}
-.skill-icon{display:grid;place-items:center;width:48px;height:48px;border-radius:13px;background:#e3edff;color:var(--blue);font-size:24px;margin-bottom:12px}
-.skill-card h3{color:var(--navy);margin:0 0 8px}
-.skill-card p{margin:0;color:var(--muted)}
-.skill-cta{margin-top:20px;padding:20px;border-radius:16px;background:linear-gradient(135deg,#10264a,#1d5ed1);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
-.skill-cta p{margin:4px 0 0;color:#e6efff}
-.skill-cta .btn{background:#fff;color:#12366e;border-color:#fff}
-@media(max-width:760px){.skills-grid{grid-template-columns:1fr}.skill-cta{align-items:flex-start}}
-
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.skill-card{padding:20px;border:1px solid #e1e9f5;border-radius:16px;background:white}
+.skill-card h3{margin:0 0 8px;color:var(--navy)}
+@media(max-width:760px){.skills-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -135,19 +128,17 @@ footer{background:#0d1d38;color:#dce6f7;text-align:center;padding:28px 18px}
 </dl></div>
 </div></div></section>
 
-
 <section id="competences">
 <h2>Profil professionnel et compétences</h2>
 <div class="panel">
-<p><strong>Ir Jean-Paul Lugozi</strong>, licencié en informatique de gestion à l'Institut supérieur de commerce de Kindu (ISC-Kindu), s'intéresse au développement de solutions numériques, à l'assistance informatique et au partage des connaissances.</p>
+<p><strong>Ir Jean-Paul Lugozi</strong> — licencié en informatique de gestion à l’Institut supérieur de commerce de Kindu (ISC-Kindu).</p>
 <div class="skills-grid">
-<article class="skill-card"><div class="skill-icon" aria-hidden="true">&lt;/&gt;</div><h3>Développement web</h3><p>Conception et réalisation de sites web et d'applications web répondant à des besoins pratiques.</p></article>
-<article class="skill-card"><div class="skill-icon" aria-hidden="true">⚙</div><h3>Maintenance informatique</h3><p>Diagnostic, entretien et résolution de problèmes informatiques pour contribuer au bon fonctionnement des équipements.</p></article>
-<article class="skill-card"><div class="skill-icon" aria-hidden="true">▣</div><h3>Formation en bureautique</h3><p>Formation et accompagnement dans l'utilisation des outils bureautiques pour les travaux scolaires et professionnels.</p></article>
+<article class="skill-card"><h3>Développement web</h3><p class="muted">Conception et réalisation de sites web et d’applications numériques adaptés aux besoins des utilisateurs.</p></article>
+<article class="skill-card"><h3>Maintenance informatique</h3><p class="muted">Entretien du matériel informatique, diagnostic et résolution des problèmes techniques courants.</p></article>
+<article class="skill-card"><h3>Formation en bureautique</h3><p class="muted">Accompagnement et formation à l’utilisation des outils bureautiques pour améliorer les compétences pratiques.</p></article>
 </div>
-<div class="skill-cta"><div><strong>Besoin d'une formation ou d'un service informatique ?</strong><p>Contactez-moi directement sur WhatsApp pour échanger sur votre besoin.</p></div><a class="btn" href="https://wa.me/243814544642?text=Bonjour%2C%20je%20vous%20contacte%20au%20sujet%20d%27une%20formation%20ou%20d%27un%20service%20informatique." target="_blank" rel="noopener">Me contacter sur WhatsApp</a></div>
-</div>
-</section>
+<div class="actions"><a class="btn primary" href="https://wa.me/243814544642?text=Bonjour%2C%20je%20souhaite%20obtenir%20des%20informations%20sur%20vos%20services%20informatiques%20ou%20formations%20en%20bureautique." target="_blank" rel="noopener">Me contacter pour un service ou une formation</a></div>
+</div></section>
 
 <section id="projets">
 <h2>Projets numériques JPS</h2>
